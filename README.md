@@ -21,9 +21,9 @@
 <!--ACTIVITY:START-->
 | 🔥 Current streak | 🏆 Longest streak (1 year) | 📆 Last 30 days | 🗓 Last year |
 |:---:|:---:|:---:|:---:|
-| **247 days** | **247 days** | **98** contributions | **499** contributions |
+| **247 days** | **247 days** | **97** contributions | **499** contributions |
 
-<sub>Updated automatically on 2026-12-21</sub>
+<sub>Updated automatically on 2026-12-22</sub>
 <!--ACTIVITY:END-->
 
 ## 🛠 Tech stack
